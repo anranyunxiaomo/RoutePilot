@@ -1,0 +1,254 @@
+/* 
+  Localizable.strings
+  StaticRouteHelper (en)
+*/
+
+"Install Helper to modify system route" = "Install Helper to modify system route";
+
+/* ── MainWindow ── */
+"helper.banner.message" = "Helper tool not installed. Route operations are unavailable. Please go to Settings to install.";
+"helper.banner.goto_settings" = "Open Settings";
+"helper.banner.bless_upgrade.message" = "A modern deployment method is available. Consider switching to SMAppService in Settings.";
+"helper.banner.pending_approval.message" = "Helper installed, but the background switch is off. Enable it in System Settings > Login Items & Extensions.";
+
+/* ── RouteListView ── */
+"route.list.all_routes.title" = "All Routes";
+"route.list.stats" = "%lld routes · %lld active";
+"route.list.add.tooltip" = "Add Route";
+"route.list.empty.label" = "No Routes";
+"route.list.empty.add_button" = "Add Route";
+"route.list.column.destination" = "Destination / CIDR";
+"route.list.column.gateway" = "Gateway / Interface";
+"route.list.column.groups" = "Groups";
+"route.list.column.active" = "Active";
+"route.list.column.actions" = "Actions";
+"route.list.action.edit" = "Edit Rule…";
+"route.list.action.assign_groups" = "Manage Groups…";
+"route.list.action.delete" = "Delete Rule";
+"route.list.action.edit.tooltip" = "Edit";
+"route.list.action.assign_groups.tooltip" = "Manage Groups";
+"route.list.action.delete.tooltip" = "Delete";
+"route.list.context.edit" = "Edit";
+"route.list.context.assign_groups" = "Manage Groups…";
+"route.list.context.delete" = "Delete";
+"route.list.context.copy" = "Copy Route Info";
+"route.list.alert.delete.title" = "Delete Route?";
+"route.list.alert.delete.active_message" = "This route is currently active and will be deactivated before deletion.";
+"route.list.alert.delete.message" = "This action cannot be undone.";
+"route.list.alert.delete.confirm" = "Delete";
+"route.list.alert.activation_error.title" = "Activation Failed";
+"route.list.alert.activation_error.confirm" = "OK";
+"route.list.alert.activation_error.unknown" = "Unknown error";
+"route.list.recovery.alert.title" = "Helper Communication Error";
+"route.list.recovery.alert.message" = "SMAppService XPC communication failed. Auto-reinstalling the helper is recommended to recover.";
+"route.list.recovery.alert.cancel" = "Cancel";
+"route.list.recovery.alert.auto_reinstall" = "Auto Reinstall (Recommended)";
+"route.list.recovery.alert.failure" = "Auto reinstall did not complete. Check permissions and try again.";
+
+/* ── SidebarView ── */
+"sidebar.all_routes" = "All Routes";
+"sidebar.section.groups" = "Groups";
+"sidebar.section.system" = "System";
+"sidebar.system.route_table" = "Route Table";
+"sidebar.group.context.rename" = "Rename";
+"sidebar.group.context.delete" = "Delete";
+"sidebar.group.alert.delete.title" = "Delete group \"%@\"?";
+"sidebar.group.alert.delete.message" = "Routes in the group will not be deleted, only disassociated.";
+"sidebar.group.alert.delete.confirm" = "Delete";
+"sidebar.group.alert.delete.cancel" = "Cancel";
+"sidebar.toolbar.add_group.tooltip" = "Add Group";
+"sidebar.toolbar.settings.tooltip" = "Settings";
+
+/* ── RouteEditSheet ── */
+"route.edit.title.add" = "Add Route";
+"route.edit.title.edit" = "Edit Route";
+"route.edit.field.destination.label" = "Destination Network";
+"route.edit.field.prefix_error" = "Prefix length must be between 0 and 32";
+"route.edit.field.network_error" = "Please enter a valid IPv4 address";
+"route.edit.field.gateway.label" = "Routing Method";
+"route.edit.gateway.ip_option" = "IP Gateway";
+"route.edit.gateway.interface_option" = "Network Interface";
+"route.edit.gateway.ip_error" = "Please enter a valid gateway IP address";
+"route.edit.gateway.interface_error" = "Interface name cannot be empty";
+"route.edit.field.groups.label" = "Groups";
+"route.edit.mask_preview.invalid" = "Invalid";
+"route.edit.button.cancel" = "Cancel";
+"route.edit.button.add" = "Add";
+"route.edit.button.save" = "Save";
+
+/* ── GroupSheets ── */
+"group.add.title" = "Add Group";
+"group.add.name.label" = "Group Name";
+"group.add.icon.label" = "Icon";
+"group.add.button.cancel" = "Cancel";
+"group.add.button.add" = "Add";
+"group.assign.title" = "Manage Groups";
+"group.assign.empty" = "No groups yet. Create one in the sidebar first.";
+"group.assign.button.cancel" = "Cancel";
+"group.assign.button.save" = "Save";
+"group.rename.title" = "Rename Group";
+"group.rename.field.placeholder" = "Group Name";
+"group.rename.button.cancel" = "Cancel";
+"group.rename.button.save" = "Save";
+
+/* ── SystemRouteTableView ── */
+"system.route.title" = "System Route Table";
+"system.route.search.placeholder" = "Search";
+"system.route.filter.my_routes" = "My Routes Only";
+"system.route.filter.my_routes.tooltip" = "Show only routes added by this app";
+"system.route.refresh.tooltip" = "Refresh route table";
+"system.route.helper_required" = "Helper must be installed to view the system route table";
+"system.route.empty.label" = "Route table is empty";
+"system.route.empty.load_button" = "Load Route Table";
+"system.route.my_routes.empty.label" = "No routes added by this app";
+"system.route.search.no_results" = "No matching routes found";
+"system.route.column.destination" = "Destination";
+"system.route.column.gateway" = "Gateway";
+"system.route.column.flags" = "Flags";
+"system.route.column.interface" = "Interface";
+"system.route.column.expire" = "Expire";
+"system.route.status.my_routes_with_time" = "%lld my routes (%lld system routes) · Last refreshed: %@";
+"system.route.status.my_routes" = "%lld my routes (%lld system routes)";
+"system.route.status.all_with_time" = "%lld routes · Last refreshed: %@";
+"system.route.status.all" = "%lld routes";
+
+/* ── Settings / Helper State ── */
+"settings.helper.state.label" = "Privileged Helper State:";
+"settings.helper.button.installed" = "Already Installed";
+"settings.helper.button.pending_activation" = "Pending Activation";
+"settings.helper.button.upgrade" = "Upgrade";
+"settings.helper.button.repair" = "Repair";
+"settings.helper.button.install" = "Install";
+"settings.helper.footer.installed" = "Helper is installed. You can now manage system routes.";
+"settings.helper.footer.pending_activation" = "Helper is installed but pending activation. Enable background permission or uninstall to retry.";
+"settings.helper.footer.needs_upgrade" = "Helper is installed but not the latest version. Upgrade recommended.";
+"settings.helper.footer.not_compatible" = "Helper is installed but the version may be incompatible. Reinstall recommended.";
+"settings.helper.footer.not_installed" = "Helper not installed. Root privileges are required to manage routes.";
+
+/* ── Settings / Helper — Active Method Footer ── */
+"settings.helper.footer.installed.method.smappservice" = "Managed by SMAppService (macOS 14+)";
+"settings.helper.footer.installed.method.smjobbless" = "Managed by SMJobBless";
+"settings.helper.footer.installed.method.pending_approval" = "Waiting for user approval in System Settings > Login Items & Extensions.";
+
+"settings.helper.uninstall.button" = "Uninstall Helper";
+"settings.helper.uninstall.alert.title" = "Are you sure you want to uninstall the helper?";
+"settings.helper.uninstall.alert.message" = "After uninstallation, this app will no longer be able to modify system routes.";
+"settings.helper.uninstall.alert.confirm" = "Uninstall";
+"settings.helper.uninstall.alert.cancel" = "Cancel";
+
+/* ── Uninstall error alert ── */
+"settings.helper.uninstall.error.title" = "Uninstall Failed";
+"settings.helper.uninstall.error.ok" = "OK";
+
+/* ── Settings / Helper — Background Switch Alert ── */
+"settings.helper.background_switch.alert.title" = "Background Permission Required";
+"settings.helper.background_switch.alert.message" = "This app needs permission to run in the background. Please enable it in System Settings > Login Items & Extensions, then try again.";
+"settings.helper.background_switch.alert.open_settings" = "Open System Settings";
+"settings.helper.background_switch.alert.cancel" = "Cancel";
+"settings.helper.pending_activation.open_settings" = "Open Login Items Settings";
+
+/* ── Install Method Chooser ── */
+"chooser.title" = "Choose Installation Method";
+"chooser.subtitle" = "Select how the privileged helper should be deployed.";
+"chooser.method.smappservice.title" = "SMAppService";
+"chooser.method.smappservice.description" = "Modern Apple method. Managed via System Settings > Login Items. Automatically updated with the app.";
+"chooser.method.smjobbless.title" = "SMJobBless";
+"chooser.method.smjobbless.description" = "Traditional method. Runs as a visible independent process (visible in Activity Monitor and ps). Requires manual reinstall to update.";
+"chooser.recommended_badge" = "Recommended";
+"chooser.button.cancel" = "Cancel";
+"chooser.button.install" = "Install";
+
+/* ── SettingsView ── */
+"settings.tab.general" = "General";
+"settings.tab.about" = "About";
+
+/* ── About ── */
+"about.app.subtitle" = "macOS dual-channel enterprise intranet routing hub.";
+"about.version" = "Version: %@";
+
+/* ── Persistence ── */
+"persistence.alert.save_failed.title" = "Save Failed";
+"persistence.alert.save_failed.message" = "Your change could not be written to disk. The edit window stays open so you can try again. If this keeps happening, please check the logs in Console.app (subsystem: com.anran.routepilot).";
+"common.ok" = "OK";
+
+/* ── Diagnostics ── */
+"diagnostics.export.menu" = "Export Diagnostics Log…";
+"diagnostics.export.hint" = "Collect app/helper logs, route table snapshot and rules for issue reports.";
+
+/* Automation & Batch */
+"route.edit.field.auto_activate.label" = "Auto-activate on launch or network change";
+"route.edit.field.auto_activate.hint" = "Automatically apply this route on startup or when network interfaces recover";
+"route.list.batch.activate_all" = "Activate All";
+"route.list.batch.deactivate_all" = "Deactivate All";
+"route.list.batch.error.title" = "Some Route Operations Failed";
+"route.list.auto_activate.tooltip" = "Auto-activate enabled";
+"sidebar.group.context.activate_all" = "Activate All Routes in Group";
+"sidebar.group.context.deactivate_all" = "Deactivate All Routes in Group";
+"settings.automation.section" = "Automation";
+"settings.automation.auto_restore.title" = "Auto-restore routes";
+"settings.automation.auto_restore.hint" = "Automatically activate marked routes on launch or network change";
+"settings.automation.launch_at_login.title" = "Launch at login";
+"settings.automation.launch_at_login.hint" = "Automatically start RoutePilot when logging in to macOS";
+"group.assign.create.placeholder" = "New group name";
+"group.assign.create.button" = "Create";
+"route.list.column.auto_activate" = "Auto";
+"route.list.batch.auto_activate_menu" = "Auto";
+"route.list.batch.enable_auto_activate" = "Enable Auto-Activate for All";
+"route.list.batch.disable_auto_activate" = "Disable Auto-Activate for All";
+"sidebar.group.context.enable_auto_activate" = "Enable Auto-Activate for Group";
+"sidebar.group.context.disable_auto_activate" = "Disable Auto-Activate for Group";
+
+/* Group Inline Create & Auto-Activate Column */
+"group.assign.create.placeholder" = "New group name";
+"group.assign.create.button" = "Create";
+"route.list.column.auto_activate" = "Auto";
+"route.list.batch.auto_activate_menu" = "Auto";
+"route.list.batch.enable_auto_activate" = "Enable Auto-Activate for All";
+"route.list.batch.disable_auto_activate" = "Disable Auto-Activate for All";
+"sidebar.group.context.enable_auto_activate" = "Enable Auto-Activate for Group";
+"sidebar.group.context.disable_auto_activate" = "Disable Auto-Activate for Group";
+"route.list.recovery.in_progress" = "Reinstalling background Helper, please wait…";
+"route.list.batch.menu" = "Batch";
+"route.list.add.button" = "Add Route";
+"route.list.auto_badge.on" = "Auto";
+"route.list.auto_badge.off" = "Manual";
+"settings.helper.open_login_items" = "Background Permission";
+"route.list.recovery.alert.open_settings" = "Open Login Items Settings";
+/* Command Parse & Preview */
+"route.edit.subtitle" = "Network / Gateway / Group / Command";
+"route.edit.command_parse.label" = "Quick Command Parse";
+"route.edit.command_parse.placeholder" = "Paste route add / ip route command to auto-fill...";
+"route.edit.command_parse.button" = "Parse";
+"route.edit.command_parse.success" = "Command parsed and fields auto-filled";
+"route.edit.command_parse.failed" = "Could not recognize command format (e.g. route add -net 20.0.0.0/8 20.70.8.65)";
+"route.edit.command_preview.label" = "Command Preview";
+"route.edit.command_preview.copy" = "Copy";
+"route.edit.command_preview.copied" = "Copied";
+/* System Proxy */
+"sidebar.system.proxy" = "System Proxy";
+"system.proxy.title" = "System Proxy";
+"system.proxy.subtitle" = "Configure HTTP / HTTPS / SOCKS proxy for iPhone USB, Wi-Fi, and other services";
+"system.proxy.config.title" = "Quick Setup";
+"system.proxy.service.label" = "Network Service";
+"system.proxy.apply_button" = "Enable Proxy";
+"system.proxy.disable_button" = "Disable Proxy";
+"system.proxy.disable_short" = "Disable";
+"system.proxy.status.off" = "Proxy Off";
+"system.proxy.feedback.applied" = "Proxy enabled successfully";
+"system.proxy.feedback.disabled" = "Proxy disabled";
+
+/* Unified Network Rules & Split PAC Proxy */
+"rule.kind.route" = "Static Route";
+"rule.kind.proxy" = "System Proxy";
+"rule.proxy.service_and_endpoint" = "Network Service & Proxy Endpoint";
+"rule.proxy.targets.label" = "Proxy Targets (Split PAC, Optional)";
+"rule.proxy.targets.hint" = "IPs, CIDRs, or domains to route via proxy (comma/newline separated, e.g. 20.0.0.0/8). All other traffic goes DIRECT. Leave blank for global proxy.";
+"rule.proxy.mode.global" = "Global Proxy";
+"rule.badge.route" = "Route";
+"rule.badge.split_proxy" = "Split Proxy";
+"rule.badge.global_proxy" = "Global Proxy";
+
+/* Helper LWCR Auto-Repair */
+"helper.banner.lwcr_repair.message" = "Background Helper signature needs refresh after update. Click to repair.";
+"helper.banner.lwcr_repair.button" = "Repair Now";
+"settings.helper.repair_reinstall" = "Repair / Reinstall Helper";

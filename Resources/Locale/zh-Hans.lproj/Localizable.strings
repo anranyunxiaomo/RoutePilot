@@ -1,0 +1,254 @@
+/* 
+  Localizable.strings
+  StaticRouteHelper (zh-Hans)
+*/
+
+"Install Helper to modify system route" = "安装助手后可以控制系统路由表";
+
+/* ── MainWindow ── */
+"helper.banner.message" = "帮助程序未安装，路由操作不可用。请前往设置安装。";
+"helper.banner.goto_settings" = "前往设置";
+"helper.banner.bless_upgrade.message" = "有更现代的部署方式可用。建议在设置中切换到 SMAppService。";
+"helper.banner.pending_approval.message" = "帮助程序已安装，但后台运行开关已关闭。请在「系统设置 > 登录项与扩展」中开启。";
+
+/* ── RouteListView ── */
+"route.list.all_routes.title" = "所有规则";
+"route.list.stats" = "%lld 条路由 · %lld 条已激活";
+"route.list.add.tooltip" = "添加路由";
+"route.list.empty.label" = "暂无路由";
+"route.list.empty.add_button" = "添加路由";
+"route.list.column.destination" = "目标网络 / CIDR";
+"route.list.column.gateway" = "网关 / 接口";
+"route.list.column.groups" = "分组";
+"route.list.column.active" = "激活";
+"route.list.column.actions" = "操作";
+"route.list.action.edit" = "编辑规则…";
+"route.list.action.assign_groups" = "管理所属分组…";
+"route.list.action.delete" = "删除规则";
+"route.list.action.edit.tooltip" = "编辑规则";
+"route.list.action.assign_groups.tooltip" = "管理分组";
+"route.list.action.delete.tooltip" = "删除规则";
+"route.list.context.edit" = "编辑";
+"route.list.context.assign_groups" = "管理分组…";
+"route.list.context.delete" = "删除";
+"route.list.context.copy" = "复制路由信息";
+"route.list.alert.delete.title" = "删除路由？";
+"route.list.alert.delete.active_message" = "该路由当前处于激活状态，删除前将自动停用。";
+"route.list.alert.delete.message" = "此操作无法撤销。";
+"route.list.alert.delete.confirm" = "删除";
+"route.list.alert.activation_error.title" = "激活失败";
+"route.list.alert.activation_error.confirm" = "确定";
+"route.list.alert.activation_error.unknown" = "未知错误";
+"route.list.recovery.alert.title" = "帮助程序通信异常";
+"route.list.recovery.alert.message" = "检测到 SMAppService 的 XPC 通信失败。建议自动重装帮助程序以恢复连接。";
+"route.list.recovery.alert.cancel" = "取消";
+"route.list.recovery.alert.auto_reinstall" = "自动重装（推荐）";
+"route.list.recovery.alert.failure" = "自动重装未完成，请检查权限设置后重试。";
+
+/* ── SidebarView ── */
+"sidebar.all_routes" = "所有规则";
+"sidebar.section.groups" = "分组";
+"sidebar.section.system" = "系统";
+"sidebar.system.route_table" = "路由表";
+"sidebar.group.context.rename" = "重命名";
+"sidebar.group.context.delete" = "删除";
+"sidebar.group.alert.delete.title" = "删除分组「%@」？";
+"sidebar.group.alert.delete.message" = "分组内的路由不会被删除，仅解除关联。";
+"sidebar.group.alert.delete.confirm" = "删除";
+"sidebar.group.alert.delete.cancel" = "取消";
+"sidebar.toolbar.add_group.tooltip" = "添加分组";
+"sidebar.toolbar.settings.tooltip" = "设置";
+
+/* ── RouteEditSheet ── */
+"route.edit.title.add" = "新增规则";
+"route.edit.title.edit" = "编辑规则";
+"route.edit.field.destination.label" = "目标网络";
+"route.edit.field.prefix_error" = "前缀长度必须在 0-32 之间";
+"route.edit.field.network_error" = "请输入有效的 IPv4 地址";
+"route.edit.field.gateway.label" = "路由方式";
+"route.edit.gateway.ip_option" = "IP 网关";
+"route.edit.gateway.interface_option" = "网络接口";
+"route.edit.gateway.ip_error" = "请输入有效的网关 IP 地址";
+"route.edit.gateway.interface_error" = "接口名称不能为空";
+"route.edit.field.groups.label" = "所属分组";
+"route.edit.mask_preview.invalid" = "无效";
+"route.edit.button.cancel" = "取消";
+"route.edit.button.add" = "添加";
+"route.edit.button.save" = "保存";
+
+/* ── GroupSheets ── */
+"group.add.title" = "添加分组";
+"group.add.name.label" = "分组名称";
+"group.add.icon.label" = "图标";
+"group.add.button.cancel" = "取消";
+"group.add.button.add" = "添加";
+"group.assign.title" = "管理分组";
+"group.assign.empty" = "尚无分组，请先在侧栏创建分组";
+"group.assign.button.cancel" = "取消";
+"group.assign.button.save" = "保存";
+"group.rename.title" = "重命名分组";
+"group.rename.field.placeholder" = "分组名称";
+"group.rename.button.cancel" = "取消";
+"group.rename.button.save" = "保存";
+
+/* ── SystemRouteTableView ── */
+"system.route.title" = "系统路由表";
+"system.route.search.placeholder" = "搜索";
+"system.route.filter.my_routes" = "仅我的路由";
+"system.route.filter.my_routes.tooltip" = "仅显示本应用添加的路由";
+"system.route.refresh.tooltip" = "刷新路由表";
+"system.route.helper_required" = "需要安装帮助程序才能查看系统路由表";
+"system.route.empty.label" = "路由表为空";
+"system.route.empty.load_button" = "加载路由表";
+"system.route.my_routes.empty.label" = "当前没有本应用添加的路由";
+"system.route.search.no_results" = "未找到匹配的我的路由";
+"system.route.column.destination" = "目标";
+"system.route.column.gateway" = "网关";
+"system.route.column.flags" = "标志";
+"system.route.column.interface" = "接口";
+"system.route.column.expire" = "过期";
+"system.route.status.my_routes_with_time" = "共 %lld 条我的路由（共 %lld 条系统路由）· 最后刷新：%@";
+"system.route.status.my_routes" = "共 %lld 条我的路由（共 %lld 条系统路由）";
+"system.route.status.all_with_time" = "共 %lld 条路由 · 最后刷新：%@";
+"system.route.status.all" = "共 %lld 条路由";
+
+/* ── Settings / Helper State ── */
+"settings.helper.state.label" = "帮助程序状态：";
+"settings.helper.button.installed" = "已安装";
+"settings.helper.button.pending_activation" = "待生效";
+"settings.helper.button.upgrade" = "升级";
+"settings.helper.button.repair" = "修复";
+"settings.helper.button.install" = "安装";
+"settings.helper.footer.installed" = "帮助程序已安装，现在可以轻松管理系统路由";
+"settings.helper.footer.pending_activation" = "帮助程序已安装但处于待生效状态，请开启后台运行权限或先卸载后重装";
+"settings.helper.footer.needs_upgrade" = "帮助程序已安装但不是最新版本，建议升级";
+"settings.helper.footer.not_compatible" = "帮助程序已安装但版本可能不兼容，建议重新安装";
+"settings.helper.footer.not_installed" = "需要安装帮助程序，路由命令需要特权才能执行";
+
+/* ── Settings / Helper — 安装方式说明 ── */
+"settings.helper.footer.installed.method.smappservice" = "由 SMAppService 管理（macOS 14+）";
+"settings.helper.footer.installed.method.smjobbless" = "由 SMJobBless 管理";
+"settings.helper.footer.installed.method.pending_approval" = "等待用户在「系统设置 > 登录项与扩展」中批准。";
+
+"settings.helper.uninstall.button" = "卸载帮助程序";
+"settings.helper.uninstall.alert.title" = "确定要卸载帮助程序吗？";
+"settings.helper.uninstall.alert.message" = "卸载完成后，此工具将无法修改系统路由。";
+"settings.helper.uninstall.alert.confirm" = "卸载";
+"settings.helper.uninstall.alert.cancel" = "取消";
+
+/* ── 卸载失败提示 ── */
+"settings.helper.uninstall.error.title" = "卸载失败";
+"settings.helper.uninstall.error.ok" = "好";
+
+/* ── Settings / Helper — 后台运行开关引导 ── */
+"settings.helper.background_switch.alert.title" = "需要后台运行权限";
+"settings.helper.background_switch.alert.message" = "此应用需要后台运行权限才能执行该操作。请在「系统设置 > 登录项与扩展」中开启，然后重试。";
+"settings.helper.background_switch.alert.open_settings" = "打开系统设置";
+"settings.helper.background_switch.alert.cancel" = "取消";
+"settings.helper.pending_activation.open_settings" = "打开登录项设置";
+
+/* ── 安装方式选择器 ── */
+"chooser.title" = "选择安装方式";
+"chooser.subtitle" = "请选择帮助程序的部署方式。";
+"chooser.method.smappservice.title" = "SMAppService";
+"chooser.method.smappservice.description" = "Apple 推荐的现代方式。通过「系统设置 > 登录项」管理，随应用自动更新。";
+"chooser.method.smjobbless.title" = "SMJobBless";
+"chooser.method.smjobbless.description" = "传统方式。以独立进程运行，可在活动监视器和 ps 命令中看到。升级时需重新安装。";
+"chooser.recommended_badge" = "推荐";
+"chooser.button.cancel" = "取消";
+"chooser.button.install" = "安装";
+
+/* ── SettingsView ── */
+"settings.tab.general" = "通用";
+"settings.tab.about" = "关于";
+
+/* ── About ── */
+"about.app.subtitle" = "macOS 双场景企业内网定向接入中枢。";
+"about.version" = "版本：%@";
+
+/* ── Persistence ── */
+"persistence.alert.save_failed.title" = "保存失败";
+"persistence.alert.save_failed.message" = "更改未能写入磁盘。编辑窗口已保留，可重试保存；若反复出现，请携带 Console.app 日志（subsystem: com.anran.routepilot）反馈。";
+"common.ok" = "好";
+
+/* ── 诊断 ── */
+"diagnostics.export.menu" = "导出诊断日志…";
+"diagnostics.export.hint" = "一键收集应用/助手日志、路由表快照与规则列表，便于反馈问题时定位。";
+
+/* Automation & Batch */
+"route.edit.field.auto_activate.label" = "启动或网络恢复时自动激活";
+"route.edit.field.auto_activate.hint" = "应用启动或网络接口恢复后自动下发此路由";
+"route.list.batch.activate_all" = "全部激活";
+"route.list.batch.deactivate_all" = "全部停用";
+"route.list.batch.error.title" = "部分路由操作失败";
+"route.list.auto_activate.tooltip" = "已开启自动激活";
+"sidebar.group.context.activate_all" = "激活该组所有路由";
+"sidebar.group.context.deactivate_all" = "停用该组所有路由";
+"settings.automation.section" = "自动化";
+"settings.automation.auto_restore.title" = "自动恢复路由";
+"settings.automation.auto_restore.hint" = "应用启动或网络切换后自动激活已标记的路由";
+"settings.automation.launch_at_login.title" = "开机自动启动";
+"settings.automation.launch_at_login.hint" = "登录 macOS 时自动在后台启动静态路由助手";
+"group.assign.create.placeholder" = "新建分组名称";
+"group.assign.create.button" = "创建";
+"route.list.column.auto_activate" = "自动激活";
+"route.list.batch.auto_activate_menu" = "自动激活";
+"route.list.batch.enable_auto_activate" = "全部开启自动激活";
+"route.list.batch.disable_auto_activate" = "全部关闭自动激活";
+"sidebar.group.context.enable_auto_activate" = "开启该组自动激活";
+"sidebar.group.context.disable_auto_activate" = "关闭该组自动激活";
+
+/* Group Inline Create & Auto-Activate Column */
+"group.assign.create.placeholder" = "新建分组名称";
+"group.assign.create.button" = "创建";
+"route.list.column.auto_activate" = "自动激活";
+"route.list.batch.auto_activate_menu" = "自动激活";
+"route.list.batch.enable_auto_activate" = "全部开启自动激活";
+"route.list.batch.disable_auto_activate" = "全部关闭自动激活";
+"sidebar.group.context.enable_auto_activate" = "开启该组自动激活";
+"sidebar.group.context.disable_auto_activate" = "关闭该组自动激活";
+"route.list.recovery.in_progress" = "正在自动重装后台 Helper，请稍候…";
+"route.list.batch.menu" = "批量操作";
+"route.list.add.button" = "新增规则";
+"route.list.auto_badge.on" = "自动恢复";
+"route.list.auto_badge.off" = "手动";
+"settings.helper.open_login_items" = "后台运行权限";
+"route.list.recovery.alert.open_settings" = "打开后台运行设置";
+/* Command Parse & Preview */
+"route.edit.subtitle" = "目标网络 / 网关 / 分组 / 命令";
+"route.edit.command_parse.label" = "命令快速识别";
+"route.edit.command_parse.placeholder" = "粘贴 route add / ip route 命令自动填入...";
+"route.edit.command_parse.button" = "识别";
+"route.edit.command_parse.success" = "已识别并自动填入下方配置";
+"route.edit.command_parse.failed" = "未能识别命令，请检查格式（如 route add -net 20.0.0.0/8 20.70.8.65）";
+"route.edit.command_preview.label" = "等效命令预览";
+"route.edit.command_preview.copy" = "复制";
+"route.edit.command_preview.copied" = "已复制";
+/* System Proxy */
+"sidebar.system.proxy" = "系统代理";
+"system.proxy.title" = "系统代理";
+"system.proxy.subtitle" = "快速配置 iPhone USB、Wi-Fi 等网络服务的 HTTP / HTTPS / SOCKS 代理";
+"system.proxy.config.title" = "快速配置";
+"system.proxy.service.label" = "网络服务";
+"system.proxy.apply_button" = "一键开启代理";
+"system.proxy.disable_button" = "关闭该服务代理";
+"system.proxy.disable_short" = "关闭代理";
+"system.proxy.status.off" = "未开启代理";
+"system.proxy.feedback.applied" = "已成功开启代理";
+"system.proxy.feedback.disabled" = "已关闭代理";
+
+/* Unified Network Rules & Split PAC Proxy */
+"rule.kind.route" = "静态路由";
+"rule.kind.proxy" = "系统代理";
+"rule.proxy.service_and_endpoint" = "网络服务与代理地址";
+"rule.proxy.targets.label" = "指定代理目标（分流模式，可选）";
+"rule.proxy.targets.hint" = "填写需要走代理的 IP、CIDR 网段或域名（逗号/换行分隔，如 20.0.0.0/8, 10.1.2.3），其余流量全部直连；留空则为全局代理。";
+"rule.proxy.mode.global" = "全局代理";
+"rule.badge.route" = "静态路由";
+"rule.badge.split_proxy" = "分流代理";
+"rule.badge.global_proxy" = "全局代理";
+
+/* Helper LWCR Auto-Repair */
+"helper.banner.lwcr_repair.message" = "检测到覆盖安装后后台 Helper 签名未刷新，点击一键修复即可恢复。";
+"helper.banner.lwcr_repair.button" = "一键修复";
+"settings.helper.repair_reinstall" = "修复 / 重装 Helper";
